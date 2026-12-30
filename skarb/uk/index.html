@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Skarb: особисті фінанси на власному сервері</title>
+	<meta name="description" content="Облік сімейних фінансів на власному сервері: витрати, податки ФОП, інвестиції та борги. Відкритий код.">
+	<meta property="og:title" content="Skarb: особисті фінанси на власному сервері">
+	<meta property="og:description" content="Облік сімейних фінансів на власному сервері: витрати, податки ФОП, інвестиції та борги. Відкритий код.">
+	<meta property="og:image" content="https://birrgrrim.github.io/skarb/img/uk/overview.webp">
+	<link rel="alternate" hreflang="en" href="https://birrgrrim.github.io/skarb/">
+	<link rel="alternate" hreflang="uk" href="https://birrgrrim.github.io/skarb/uk/">
+	<link rel="icon" href="../icon.svg">
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<header class="hero">
+		<nav class="wrap">
+			<a href="/">Володимир Гнатейко</a>
+			<a href="../" hreflang="en" lang="en">English</a>
+			<a href="https://github.com/birrgrrim/skarb">GitHub</a>
+		</nav>
+		<div class="wrap top">
+			<h1>Усі гроші родини на власному сервері</h1>
+			<div>
+				<p>Skarb збирає разом витрати, податки ФОП, інвестиції та борги. Записи лишаються на твоєму компʼютері, а код відкритий.</p>
+				<div class="actions"><a class="button main" href="#demo">Спробувати демо</a> <a class="button" href="https://github.com/birrgrrim/skarb">Код на GitHub</a></div>
+			</div>
+		</div>
+		<div class="wrap"><div class="shot"><img src="../img/uk/overview.webp" width="2000" height="1344" alt="Огляд у Skarb: місяць у цифрах, капітал і його зростання за рік"></div></div>
+	</header>
+	<main>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>Видно, куди пішов місяць</h2><p>Кожну категорію порівняно з попереднім місяцем, і в кожної є своя історія. Покупку можна позначити, для кого вона, навіть якщо для кота. Перекази між своїми рахунками ніколи не стають витратами.</p><p class="note">Усі імена й суми на картинках вигадані.</p></div>
+				<div class="shot"><img src="../img/uk/spending.webp" width="1500" height="741" alt="Витрати за категоріями: кільцева діаграма і список" loading="lazy"></div>
+			</div>
+		</section>
+		<section class="band white">
+			<div class="wrap">
+				<div class="head"><h2>Податки ФОП, пораховані по кварталах</h2><p>Для третьої групи єдиного податку без ПДВ. Skarb бере дохід за офіційним курсом НБУ, рахує єдиний податок, військовий збір і ЄСВ та показує, що сплачено, скільки лишилося й до якого числа.</p></div>
+				<div class="shot"><img src="../img/uk/taxes.webp" width="1760" height="915" alt="Таблиця податків за квартал зі строками й залишком до сплати" loading="lazy"></div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap">
+				<div class="head"><h2>Чи варті були інвестиції того?</h2><p>Фонди й ОВДП разом із дивідендами, купонами та податком. А далі чесне запитання: що, якби ті самі гроші в ті самі дні пішли в долари, депозит, золото чи S&amp;P 500?</p></div>
+				<div class="pair"><div class="shot"><img src="../img/uk/market.webp" width="1400" height="811" alt="Власні інвестиції поруч з інфляцією, S&amp;P 500, депозитом, доларами й золотом" loading="lazy"></div><div class="shot"><img src="../img/uk/investments.webp" width="1400" height="982" alt="Портфель за активами й заробіток по місяцях" loading="lazy"></div></div>
+			</div>
+		</section>
+		<section class="band dark">
+			<div class="wrap">
+				<div class="head"><h2>Claude читає виписку. Вирішуєш ти.</h2><p>Дай асистенту банківську виписку, і він запропонує операції через MCP. Якщо не певен, то запитає. Нічого не враховується, доки ти не підтвердиш.</p></div>
+				<div class="flow" data-reading="Claude читає…" data-waiting="Чекає на тебе" data-recorded="Записано">
+					<div class="sheet bank"><h3>Банківська виписка</h3><ul>
+						<li>FARMERS MARKET 14 <b>−1 284,40</b></li>
+						<li>TOY WORKSHOP LLC <b>−2 150,00</b></li>
+						<li>VETCLINIC POS 0231 <b>−890,00</b></li>
+						<li>P2P *4471 <b>−5 000,00</b></li>
+					</ul></div>
+					<div class="sheet drafts"><h3>Чернетки у Skarb</h3><ul>
+						<li class="done"><span>Продукти</span> <b>−1 284,40 ₴</b><small>Фермерський ринок</small></li>
+						<li class="done"><span>Подарунки</span> <b>−2 150,00 ₴</b><small class="ask">Це подарунок чи щось для себе?</small></li>
+						<li class="done"><span>Ветеринар</span> <b>−890,00 ₴</b><small>Ветклініка, кіт Бублик</small></li>
+						<li class="done"><span>Основна картка → Картка Дарини</span> <b>5 000,00 ₴</b><small>Переказ, а не витрата</small></li>
+					</ul><div class="confirm"><span role="status">Записано</span><button type="button">Підтвердити</button></div></div>
+				</div>
+				<p class="note">Асистент не обовʼязковий. Усе, що читає Claude, надсилається в Anthropic, а ключ доступу можна будь-коли відкликати.</p>
+			</div>
+		</section>
+		<section class="band white">
+			<div class="wrap split flip">
+				<div><h2>Коли закінчиться кредит?</h2><p>Skarb знає наступний платіж і останній. Заплатиш більше, і календар стане коротшим. Гроші, позичені друзям, теж тут.</p></div>
+				<div class="shot"><img src="../img/uk/debts.webp" width="1400" height="656" alt="Борг по місяцях і скільки вже погашено за авто" loading="lazy"></div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>Звіт за <span class="whole">будь-який</span> період</h2><p>Місяць, квартал, рік або свої дати на одній сторінці. PDF зберігається просто з браузера.</p></div>
+				<div class="shot"><img src="../img/uk/report.webp" width="1400" height="1491" alt="Звіт за місяць: капітал, заощадження й короткий підсумок" loading="lazy"></div>
+			</div>
+		</section>
+		<section class="band own" id="demo">
+			<div class="wrap split">
+				<div><h2>Спробуй на чужих грошах</h2><p>Демо вигадує родину з історією на понад рік. Воно живе окремо від твоїх даних. Потрібні uv і Node.js 24.</p><p><a href="https://github.com/birrgrrim/skarb/blob/main/docs/DEPLOY.md">Як встановити назавжди</a></p><p class="note">Skarb ще на ранній стадії розробки. Інтерфейс українською та англійською. Ліцензія MIT.</p></div>
+				<pre><code>git clone https://github.com/birrgrrim/skarb.git
+cd skarb
+make setup
+make demo LANGUAGE=uk</code></pre>
+			</div>
+		</section>
+	</main>
+	<footer><div class="wrap"><span>Володимир Гнатейко</span><a href="/">birrgrrim.github.io</a><a href="https://github.com/birrgrrim/skarb">GitHub</a></div></footer>
+	<script src="../flow.js"></script>
+</body>
+</html>
