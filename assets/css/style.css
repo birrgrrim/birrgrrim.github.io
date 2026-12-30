@@ -44,3 +44,7 @@ footer { background: var(--ink); color: #cfc7b9; padding-block: 28px; font-size:
 	.project .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media (max-width: 600px) {
+	.skarb img { width: min(300px, 100%); margin: 0 auto -56px; border-bottom: 0; border-radius: 36px 36px 0 0; }
+	.skarb img:hover { transform: none; }
+}
