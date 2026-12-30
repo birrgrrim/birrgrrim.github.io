@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>BeanBrain: remembers the grind of every coffee</title>
+	<meta name="description" content="A home coffee diary: the grind for each bag, dialling in an espresso, and the ratings of everyone who drinks it. Open source.">
+	<meta property="og:title" content="BeanBrain: remembers the grind of every coffee">
+	<meta property="og:description" content="A home coffee diary: the grind for each bag, dialling in an espresso, and the ratings of everyone who drinks it. Open source.">
+	<meta property="og:image" content="https://birrgrrim.github.io/beanbrain/img/en/home.webp">
+	<link rel="alternate" hreflang="en" href="https://birrgrrim.github.io/beanbrain/">
+	<link rel="alternate" hreflang="uk" href="https://birrgrrim.github.io/beanbrain/uk/">
+	<link rel="icon" href="icon.svg">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="hero">
+		<svg class="ring" viewBox="-500 -500 1000 1000" aria-hidden="true"><circle r="440" pathLength="720" /><circle class="main" r="428" pathLength="720" /></svg>
+		<nav class="wrap">
+			<a href="/">Volodymyr Gnateiko</a>
+			<a href="uk/" hreflang="uk" lang="uk">Українською</a>
+			<a href="https://github.com/birrgrrim/beanbrain">GitHub</a>
+		</nav>
+		<div class="wrap top">
+			<h1>What was the grind for this one?</h1>
+			<div>
+				<p>BeanBrain remembers it for every bag at home, helps to dial in a new one, and knows which coffee is worth buying again. It runs on your own computer, and the code is open.</p>
+				<div class="actions"><a class="button main" href="#demo">Try the demo</a> <a class="button" href="https://github.com/birrgrrim/beanbrain">Code on GitHub</a></div>
+			</div>
+		</div>
+		<div class="wrap"><div class="shot"><picture><source media="(max-width: 600px)" srcset="img/en/home-phone.webp" width="744" height="1610"><img src="img/en/home.webp" width="2000" height="1250" alt="Bags at home, each with the grind to set"></picture></div></div>
+	</header>
+	<main>
+		<section class="band dark">
+			<div class="wrap split even">
+				<div><h2>Dial it in</h2><p>An espresso should take about 25 seconds. Slower needs a coarser grind, faster a finer one. BeanBrain keeps every brew and tells what to set next. Try it here:</p></div>
+				<div class="dial" data-start="A new bag. Pull the first shot and see." data-slow="{s} s, slow. Go coarser, try {n}." data-fast="{s} s, fast. Go finer, try {n}." data-found="{s} s. Dialled in, the grind is saved." data-pull="Pull a shot" data-again="Another coffee" data-seconds="s">
+					<svg class="scale" viewBox="-150 -222 300 86" aria-hidden="true" hidden><g></g><path d="M-7 -221h14l-7 13Z" /></svg>
+					<div class="set"><button type="button" class="step" aria-label="Finer" hidden>−</button><output class="grind">16.6</output><button type="button" class="step" aria-label="Coarser" hidden>+</button></div>
+					<div class="ends" aria-hidden="true"><span>Finer</span><span>Coarser</span></div>
+					<p class="says" role="status">25 s. Dialled in, the grind is saved.</p>
+					<button type="button" class="button main pull" hidden>Pull a shot</button>
+					<div class="log"><div class="loghead"><b>Brews</b><span>goal 25 s</span></div><ol>
+						<li><b>16.6</b><span class="track"><i style="left:50%"></i></span><span>25 s</span></li>
+						<li><b>16</b><span class="track"><i style="left:60%"></i></span><span>30 s</span></li>
+						<li><b>15.5</b><span class="track"><i style="left:68%"></i></span><span>34 s</span></li>
+					</ol></div>
+				</div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>A new coffee does not start from zero</h2><p>BeanBrain looks at what worked for other coffee from the same country, or from its neighbours, and offers a grind to start from.</p><p class="note">The people, roasteries and coffees in the pictures are invented.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="img/en/new-phone.webp" width="744" height="1322"><img src="img/en/new.webp" width="1400" height="936" alt="A new Kenyan coffee starts from the grinds of other African ones" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band foam">
+			<div class="wrap split flip">
+				<div><h2>Clean the grinder, and the numbers move</h2><p>After a cleaning the same grind sits at another number. Dial in one coffee again, and BeanBrain moves all the others by the same amount. Those are marked as estimates until you check them.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="img/en/cleaning-phone.webp" width="744" height="1797"><img src="img/en/cleaning.webp" width="1400" height="1344" alt="A grind of 18 from before the cleaning is now estimated as 15.2" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>For one, two or the whole family</h2><p>Keep the diary just for yourself, or add everyone at home who drinks coffee. Each person rates in coffee beans, one to ten, with a few words if they like. Tastes differ, so the ratings are never mixed into an average.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="img/en/taste-phone.webp" width="744" height="1244"><img src="img/en/taste.webp" width="1400" height="931" alt="Ratings of two people in coffee beans: six and nine" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band foam">
+			<div class="wrap">
+				<div class="head"><h2>Before you buy it again</h2><p>All the coffee so far, with a verdict: everyone likes it, only some do, or do not buy. If you drink alone, it is simply your own opinion. Nobody has to remember that the grey bag was a mistake.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="img/en/buy-phone.webp" width="744" height="1610"><img src="img/en/buy.webp" width="2000" height="1250" alt="Coffee tried so far, with a verdict for each" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band dark">
+			<div class="wrap split even">
+				<div><h2>Tell Claude, and it is written down</h2><p>Connect Claude over MCP and talk about coffee in plain words. It records what you say, and can compare the ratings with what the roastery sells now.</p><p class="note">An example of a conversation. Claude is optional, and what it reads is sent to Anthropic. Adding a bag by link works with the shop of MadHeads for now.</p></div>
+				<div class="chat">
+					<p class="me">Night Ferry is finished, 7 from me, 9 from Daryna. Opened the Kingfisher, ground it at 16.6, took 26 seconds.</p>
+					<ul><li><b>Night Ferry</b> finished. Taras 7, Daryna 9</li><li><b>Kingfisher</b> opened</li><li><b>Kingfisher</b> at 16.6 in 26 s: dialled in</li></ul>
+					<p class="me">What should I order that everyone will like?</p>
+					<p class="claude">Morning Heron again: it got nothing below 9. To try something new, look for a natural Honduras, since everyone liked Old Lighthouse.</p>
+				</div>
+			</div>
+		</section>
+		<section class="band own" id="demo">
+			<div class="wrap split even">
+				<div><h2>Try it with someone else's coffee</h2><p>The demo invents a household with a dozen coffees. It is kept apart from your own data. You need uv and Node.js 22 or newer.</p><p><a href="https://github.com/birrgrrim/beanbrain/blob/main/docs/DEPLOY.md">How to install it for good</a></p><p class="note">BeanBrain has no login, so keep it inside your home network. It is a personal project at an early stage, in English and Ukrainian, under the MIT license.</p></div>
+				<pre><code>git clone https://github.com/birrgrrim/beanbrain.git
+cd beanbrain
+make setup
+make demo</code></pre>
+			</div>
+		</section>
+	</main>
+	<footer><div class="wrap"><span>Volodymyr Gnateiko</span><a href="/">birrgrrim.github.io</a><a href="https://github.com/birrgrrim/beanbrain">GitHub</a></div></footer>
+	<script src="dial.js"></script>
+</body>
+</html>

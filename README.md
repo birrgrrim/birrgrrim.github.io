@@ -7,6 +7,9 @@ Personal developer page of Volodymyr Gnateiko. Visit [birrgrrim.github.io](https
 ### [Skarb](https://birrgrrim.github.io/skarb/)
 Personal finances on your own server
 
+### [BeanBrain](https://birrgrrim.github.io/beanbrain/)
+A coffee diary: grinds, dialling in and ratings
+
 ### [MLTune](https://birrgrrim.github.io/mltune/)
 Machine Learning parameter tuning tool
 

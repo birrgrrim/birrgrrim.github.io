@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>BeanBrain: памʼятає помел кожної кави</title>
+	<meta name="description" content="Домашній щоденник кави: помел для кожної пачки, підбір еспресо й оцінки всіх, хто її пʼє. Відкритий код.">
+	<meta property="og:title" content="BeanBrain: памʼятає помел кожної кави">
+	<meta property="og:description" content="Домашній щоденник кави: помел для кожної пачки, підбір еспресо й оцінки всіх, хто її пʼє. Відкритий код.">
+	<meta property="og:image" content="https://birrgrrim.github.io/beanbrain/img/uk/home.webp">
+	<link rel="alternate" hreflang="en" href="https://birrgrrim.github.io/beanbrain/">
+	<link rel="alternate" hreflang="uk" href="https://birrgrrim.github.io/beanbrain/uk/">
+	<link rel="icon" href="../icon.svg">
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<header class="hero">
+		<svg class="ring" viewBox="-500 -500 1000 1000" aria-hidden="true"><circle r="440" pathLength="720" /><circle class="main" r="428" pathLength="720" /></svg>
+		<nav class="wrap">
+			<a href="/uk/">Володимир Гнатейко</a>
+			<a href="../" hreflang="en" lang="en">English</a>
+			<a href="https://github.com/birrgrrim/beanbrain">GitHub</a>
+		</nav>
+		<div class="wrap top">
+			<h1>На якому помелі була ця кава?</h1>
+			<div>
+				<p>BeanBrain памʼятає це для кожної пачки вдома, допомагає підібрати нову і знає, яку каву варто взяти ще раз. Він працює на твоєму компʼютері, а код відкритий.</p>
+				<div class="actions"><a class="button main" href="#demo">Спробувати демо</a> <a class="button" href="https://github.com/birrgrrim/beanbrain">Код на GitHub</a></div>
+			</div>
+		</div>
+		<div class="wrap"><div class="shot"><picture><source media="(max-width: 600px)" srcset="../img/uk/home-phone.webp" width="744" height="1610"><img src="../img/uk/home.webp" width="2000" height="1250" alt="Пачки вдома, і в кожної помел, який треба поставити"></picture></div></div>
+	</header>
+	<main>
+		<section class="band dark">
+			<div class="wrap split even">
+				<div><h2>Підбери помел</h2><p>Еспресо має литися близько 25 секунд. Повільніше: мели грубіше, швидше: мели дрібніше. BeanBrain зберігає кожен пролив і підказує, що поставити далі. Спробуй просто тут:</p></div>
+				<div class="dial" data-start="Нова пачка. Зроби перший пролив і побачиш." data-slow="{s} с, повільно. Мели грубіше, спробуй {n}." data-fast="{s} с, швидко. Мели дрібніше, спробуй {n}." data-found="{s} с. Підібрано, помел збережено." data-pull="Зробити пролив" data-again="Інша кава" data-seconds="с">
+					<svg class="scale" viewBox="-150 -222 300 86" aria-hidden="true" hidden><g></g><path d="M-7 -221h14l-7 13Z" /></svg>
+					<div class="set"><button type="button" class="step" aria-label="Дрібніше" hidden>−</button><output class="grind">16,6</output><button type="button" class="step" aria-label="Грубіше" hidden>+</button></div>
+					<div class="ends" aria-hidden="true"><span>Дрібніше</span><span>Грубіше</span></div>
+					<p class="says" role="status">25 с. Підібрано, помел збережено.</p>
+					<button type="button" class="button main pull" hidden>Зробити пролив</button>
+					<div class="log"><div class="loghead"><b>Проливи</b><span>ціль 25 с</span></div><ol>
+						<li><b>16,6</b><span class="track"><i style="left:50%"></i></span><span>25 с</span></li>
+						<li><b>16</b><span class="track"><i style="left:60%"></i></span><span>30 с</span></li>
+						<li><b>15,5</b><span class="track"><i style="left:68%"></i></span><span>34 с</span></li>
+					</ol></div>
+				</div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>Нова кава починається не з нуля</h2><p>BeanBrain дивиться, який помел підійшов іншій каві з тієї ж країни або із сусідніх, і пропонує, з чого почати.</p><p class="note">Люди, обсмажчики й кава на картинках вигадані.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="../img/uk/new-phone.webp" width="744" height="1322"><img src="../img/uk/new.webp" width="1400" height="936" alt="Нова кенійська кава починає з помелів інших африканських" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band foam">
+			<div class="wrap split flip">
+				<div><h2>Після чистки гріндера числа зсуваються</h2><p>Той самий помел тепер стоїть на іншому числі. Підбери заново одну каву, і BeanBrain зсуне решту на стільки ж. Доки не перевіриш, вони позначені як приблизні.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="../img/uk/cleaning-phone.webp" width="744" height="1797"><img src="../img/uk/cleaning.webp" width="1400" height="1344" alt="Помел 18 до чистки тепер оцінено як 15,2" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band">
+			<div class="wrap split">
+				<div><h2>Для одного, двох чи всієї родини</h2><p>Веди щоденник лише для себе або додай усіх, хто вдома пʼє каву. Кожен ставить оцінку в зернятках, від одного до десяти, і за бажання додає кілька слів. Смаки різні, тому оцінки не змішуються в середню.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="../img/uk/taste-phone.webp" width="744" height="1244"><img src="../img/uk/taste.webp" width="1400" height="973" alt="Оцінки двох людей у зернятках: шість і девʼять" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band foam">
+			<div class="wrap">
+				<div class="head"><h2>Перш ніж купити ще раз</h2><p>Уся кава, яку вже пили, з підсумком: подобається всім, лише декому чи не брати. Якщо каву пʼєш лише ти, це просто твоя думка. Нікому не треба памʼятати, що сіра пачка була помилкою.</p></div>
+				<div class="shot"><picture><source media="(max-width: 600px)" srcset="../img/uk/buy-phone.webp" width="744" height="1610"><img src="../img/uk/buy.webp" width="2000" height="1250" alt="Кава, яку вже пили, з підсумком для кожної" loading="lazy"></picture></div>
+			</div>
+		</section>
+		<section class="band dark">
+			<div class="wrap split even">
+				<div><h2>Скажи Claude, і все записано</h2><p>Підключи Claude через MCP і говори про каву звичайними словами. Він запише сказане, а ще може порівняти оцінки з тим, що зараз продає обсмажчик.</p><p class="note">Це приклад розмови. Claude не обовʼязковий, а все, що він читає, надсилається в Anthropic. Додавати пачку за посиланням поки можна лише з магазину MadHeads.</p></div>
+				<div class="chat">
+					<p class="me">Night Ferry закінчилась, мені 7, Дарині 9. Відкрив Kingfisher, змолов на 16,6, вийшло 26 секунд.</p>
+					<ul><li><b>Night Ferry</b> закінчилась. Тарас 7, Дарина 9</li><li><b>Kingfisher</b> відкрита</li><li><b>Kingfisher</b> на 16,6 за 26 с: підібрано</li></ul>
+					<p class="me">Що замовити, щоб сподобалось усім?</p>
+					<p class="claude">Ще раз Morning Heron: у неї самі девʼятки. А з нового пошукай натуральний Гондурас, бо Old Lighthouse сподобалась усім.</p>
+				</div>
+			</div>
+		</section>
+		<section class="band own" id="demo">
+			<div class="wrap split even">
+				<div><h2>Спробуй на чужій каві</h2><p>Демо вигадує родину з дюжиною пачок. Воно живе окремо від твоїх даних. Потрібні uv і Node.js 22 або новіший.</p><p><a href="https://github.com/birrgrrim/beanbrain/blob/main/docs/DEPLOY.md">Як встановити назавжди</a></p><p class="note">У BeanBrain немає входу з паролем, тож тримай його в домашній мережі. Це особистий проєкт на ранній стадії, українською та англійською, з ліцензією MIT.</p></div>
+				<pre><code>git clone https://github.com/birrgrrim/beanbrain.git
+cd beanbrain
+make setup
+make demo LANGUAGE=uk</code></pre>
+			</div>
+		</section>
+	</main>
+	<footer><div class="wrap"><span>Володимир Гнатейко</span><a href="/uk/">birrgrrim.github.io</a><a href="https://github.com/birrgrrim/beanbrain">GitHub</a></div></footer>
+	<script src="../dial.js"></script>
+</body>
+</html>
