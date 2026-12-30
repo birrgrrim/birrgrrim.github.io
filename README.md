@@ -4,6 +4,9 @@ Personal developer page of Volodymyr Gnateiko. Visit [birrgrrim.github.io](https
 
 ## Projects
 
+### [Skarb](https://birrgrrim.github.io/skarb/)
+Personal finances on your own server
+
 ### [MLTune](https://birrgrrim.github.io/mltune/)
 Machine Learning parameter tuning tool
 
@@ -19,6 +22,7 @@ This site is built with plain HTML/CSS for simplicity and speed.
 
 ### Local Setup
 ```bash
-# Just clone and open index.html
 git clone https://github.com/birrgrrim/birrgrrim.github.io.git
 cd birrgrrim.github.io
+python3 -m http.server 42019   # then open http://localhost:42019
+```

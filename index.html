@@ -1,49 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Volodymyr Gnateiko</title>
-    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Volodymyr Gnateiko</title>
+	<meta name="description" content="Software developer. These are the things I build in my own time.">
+	<link rel="alternate" hreflang="en" href="https://birrgrrim.github.io/">
+	<link rel="alternate" hreflang="uk" href="https://birrgrrim.github.io/uk/">
+	<link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-    <h1>Volodymyr Gnateiko</h1>
-    <p>Software Developer</p>
-
-    <h2>Projects</h2>
-    
-    <div class="project">
-        <h3><a href="https://github.com/birrgrrim/mltune">MLTune</a></h3>
-        <p>Machine Learning parameter tuning tool</p>
-        <div class="project-links">
-            <a href="https://pypi.org/project/mltune/">PyPI Package</a> | 
-            <a href="/mltune/">Documentation</a>
-        </div>
-        <div class="tags">
-            <span class="tag">Machine Learning</span>
-            <span class="tag">Python</span>
-            <span class="tag">PyPI</span>
-        </div>
-    </div>
-
-    <div class="project">
-        <h3><a href="https://github.com/birrgrrim/olang-vscode">O Language Extension</a></h3>
-        <p>VS Code and Cursor IDE extension for O programming language</p>
-        <div class="project-links">
-            <a href="https://marketplace.visualstudio.com/items?itemName=birrgrrim.olang">VS Code Marketplace</a> | 
-            <a href="https://open-vsx.org/extension/birrgrrim/olang">Open VSX Registry</a>
-        </div>
-        <div class="tags">
-            <span class="tag">VS Code</span>
-            <span class="tag">Cursor IDE</span>
-            <span class="tag">O Language</span>
-        </div>
-    </div>
-
-    <footer>
-        <div class="social-links">
-            <a href="https://github.com/birrgrrim">GitHub</a>
-        </div>
-    </footer>
+	<header class="wrap">
+		<nav><a href="/uk/" hreflang="uk" lang="uk">Українською</a> <a href="https://github.com/birrgrrim">GitHub</a></nav>
+		<div class="intro"><h1>Volodymyr Gnateiko</h1><p>Software developer. These are the things I build in my own time.</p></div>
+	</header>
+	<main>
+		<section class="project skarb"><div class="wrap">
+			<div>
+				<h2><a href="/skarb/">Skarb</a></h2>
+				<p>Personal finances on your own server: spending, sole proprietor taxes, investments and debts.</p>
+				<div class="links"><a href="/skarb/">See what it does</a> <a href="https://github.com/birrgrrim/skarb">Code</a></div>
+			</div>
+			<a href="/skarb/"><img src="/skarb/img/en/overview.webp" width="2000" height="1344" alt="Skarb overview with net worth over a year"></a>
+		</div></section>
+		<section class="project mltune"><div class="wrap">
+			<div>
+				<h2><a href="/mltune/">MLTune</a></h2>
+				<p>Tunes hyperparameters and picks features for scikit-learn, XGBoost and LightGBM models.</p>
+				<div class="links"><a href="/mltune/">Documentation</a> <a href="https://pypi.org/project/mltune/">PyPI</a> <a href="https://github.com/birrgrrim/mltune">Code</a></div>
+			</div>
+			<div class="grid" role="img" aria-label="A grid of parameters with the best pair highlighted"><span>max_depth</span><span>90</span><span>95</span><span>100</span><span>105</span><span>110</span><span>9</span><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><span>10</span><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i class="best" style="--n:8"></i><i style="--n:9"></i><span>11</span><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i></div>
+		</div></section>
+		<section class="project olang"><div class="wrap">
+			<div>
+				<h2><a href="https://github.com/birrgrrim/olang-vscode">O Language</a></h2>
+				<p>An extension for VS Code and Cursor: syntax highlighting, and a REPL that runs the selected code.</p>
+				<div class="links"><a href="https://marketplace.visualstudio.com/items?itemName=birrgrrim.olang">VS Code Marketplace</a> <a href="https://open-vsx.org/extension/birrgrrim/olang">Open VSX</a> <a href="https://github.com/birrgrrim/olang-vscode">Code</a></div>
+			</div>
+			<div class="letter" aria-hidden="true"><b></b><i></i></div>
+		</div></section>
+	</main>
+	<footer><div class="wrap"><a href="https://github.com/birrgrrim">github.com/birrgrrim</a></div></footer>
 </body>
 </html>
